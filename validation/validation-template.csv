@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input,"All 24 records valid, exit code 0","Checked 24 records: 24 valid, 0 invalid; exit code 0",pass,docs/evidence-T01.png
+T02,Missing or empty input,"Error: no data rows found, exit code 1","ERROR: no data rows found in the input file; exit code 1",pass,docs/evidence-T02.png
+T03,Constraint violation,"RUN-0002 invalid (duration), RUN-0003 invalid (stage), exit code 1","INVALID RUN-0002: duration_seconds must be between 0 and 600; INVALID RUN-0003: stage 'teleported' is not allowed; 1 valid, 2 invalid; exit code 1",pass,docs/evidence-T03.png
