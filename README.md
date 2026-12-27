@@ -34,7 +34,7 @@ Required approvals are set to 0 because I am the only contributor, and GitHub do
 | `data/mock-input.json` | Supplied JSON version of the data |
 | `output/practice-data-working.csv` | Working copy used for checks |
 | `scripts/validate.py` | Validation script (Python standard library only) |
-| `output/report-T01.csv`, `T02`, `T03` | Reports written by the script |
+| `output/report-T01.csv`, `report-T03.csv` | Reports written by the script (T02 stops with an error before a report is written) |
 | `tests/` | Inputs for the empty-input and constraint-violation tests |
 | `validation/validation-template.csv` | Expected result, observed result and evidence for each test |
 
@@ -46,7 +46,7 @@ Requires Python 3. No packages to install.
 git clone https://github.com/Eshaal15/SWYNEX-Set-up-repository-workflow.git
 cd SWYNEX-Set-up-repository-workflow
 python scripts/validate.py output/practice-data-working.csv output/report-T01.csv
-python scripts/validate.py tests/empty-input.csv output/report-T02.csv
+python scripts/validate.py tests/empty-input.csv output/report-T02.csv   # stops with an error, no report is written
 python scripts/validate.py tests/bad-values.csv output/report-T03.csv
 ```
 
